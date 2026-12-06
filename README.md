@@ -3,7 +3,7 @@
 My assignments and projects from the **GIG Skill Boost Program**, Front-End Development track (React + TypeScript).
 
 **Format:** 8 weeks, 8 modules, live sessions + recorded content
-**Author:** Khloud Ahmed Mahmoud ([@KhlouddAhmed](https://github.com/KhlouddAhmed))
+**Author:** Khloud Ahmed([@KhlouddAhmed](https://github.com/KhlouddAhmed))
 
 ---
 
@@ -26,24 +26,19 @@ This track takes a learner from web basics to building and deploying a complete,
 ```
 .
 ├── README.md
-├── module-01-html/
-├── module-02-css-responsive/
-├── module-03-javascript-dom/
-├── module-04-react-fundamentals/
-├── module-05-react-typescript-forms/
-├── module-06-hooks-apis/
-├── module-07-routing-auth/
-└── module-08-final-project/
+├── task-1/    # Module 01: portfolio page structure (HTML only)
+├── task-2/    # Module 02: portfolio page, Figma to HTML5 + CSS3
+└── task-3/    # Module 02: portfolio page, responsive (tablet + mobile)
 ```
 
-Each module folder contains one sub-folder per assignment (for example `assignment-01/`), each with its own code and a short README.
+Each task folder contains its own code (`index.html`, `style.css`, `imgs/`). More task folders are added as the course continues.
 
 ## Modules and Progress
 
 | # | Module | Status |
 |---|--------|--------|
-| 01 | Introduction to Web Development & HTML | In progress |
-| 02 | CSS & Responsive Design | Not started |
+| 01 | Introduction to Web Development & HTML | Completed |
+| 02 | CSS & Responsive Design | In progress |
 | 03 | JavaScript Fundamentals & DOM | Not started |
 | 04 | React Fundamentals | Not started |
 | 05 | React, TypeScript & Forms | Not started |
@@ -55,9 +50,18 @@ Each module folder contains one sub-folder per assignment (for example `assignme
 
 | Module | Assignment | Folder | Notes |
 |--------|------------|--------|-------|
-| 01 | Assignment 1 | `module-01-html/assignment-01` | Coming soon |
+| 01 | Portfolio page structure (HTML only) | `task-1` | Completed. Semantic HTML5 layout for a portfolio page |
+| 02 | Portfolio page: Figma to code | `task-2` | Completed. Pixel-matched HTML5 + CSS3 from a Figma design (Flexbox, Grid, Font Awesome, portfolio hover overlay), no frameworks |
+| 02 | Portfolio page: responsive | `task-3` | Completed. Desktop, tablet and mobile layouts with media queries (`min-width: 1024px`, `768px–1023px`, `max-width: 767px`) |
 
 _This table is updated as each assignment is completed._
+
+### Highlights: Responsive Portfolio
+
+- **Desktop (1024px and up):** hero with image on the right, 3-column services grid, 3x3 portfolio grid, form and contact cards side by side.
+- **Tablet (768px to 1023px):** 2-column services, 3-column portfolio, form on top with the contact cards in a 2-per-row grid below.
+- **Mobile (767px and below):** hero image on top, 1-column services, 2-column portfolio, stacked form and cards, 2x2 logo grid.
+- **Live demo:** [Demo](https://khlouddahmed.github.io/practice-portfolio/)
 
 ## Final Project
 
@@ -70,7 +74,7 @@ The final team project is a front-end application built and deployed to producti
 
 ## Running an Assignment Locally
 
-HTML/CSS/JS assignments: open `index.html` in a browser.
+HTML/CSS/JS assignments: open `index.html` in a browser (or use the VS Code Live Server extension).
 
 React assignments:
 
@@ -91,4 +95,3 @@ Requires [Node.js](https://nodejs.org/) and npm.
 ## Contact
 
 - GitHub: [KhlouddAhmed](https://github.com/KhlouddAhmed)
-- Location: Mansoura, Egypt
